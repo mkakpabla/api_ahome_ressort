@@ -1,0 +1,17 @@
+services:
+  api:
+    build: .
+    container_name: ahome_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./data:/app/data
+    environment:
+      - DATABASE_URL=sqlite:///./data/sql_app.db
+    restart: always
+
+# Persistance des données et médias
+volumes:
+  uploads:
+  data:

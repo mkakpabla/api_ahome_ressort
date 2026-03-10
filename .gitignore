@@ -1,0 +1,5 @@
+.venv
+ahome.db
+uploads/
+*.pyc
+__pycache__/
